@@ -1,4 +1,5 @@
-# Welcome to wiki for the Masters Level 7 Trailblazer project - Designing the Strategic Sales Director apprenticeship!
+# Welcome to wiki for the Masters Level 7 Trailblazer project:
+    Designing the Strategic Sales Director apprenticeship!
 
 ## What is an apprenticeship ?
 
